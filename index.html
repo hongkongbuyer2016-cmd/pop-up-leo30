@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>レオ君地獄たたき</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🐹 レオ君地獄たたき 🐹</h1>
+  <button id="startBtn">開始遊戲</button>
+  <div class="info-container">
+    <div id="score">分數: 0</div>
+    <div id="level">關卡: 1</div>
+    <div id="level-goal">目標: 5</div>
+    <div id="timer">時間: 120</div>
+  </div>
+  <div id="score-change"></div>
+  <div class="game">
+    <div class="hole">
+      <div class="mole"><img src="pet_head_normal.png"></div>
+      <div class="bomb"><img src="bomb.png"></div>
+      <div class="star"><img src="star.png"></div>
+      <div class="jackpot-star"><img src="jackpot-star.png"></div>
+      <div class="special-mole"><img src="special_mole.png"></div>
+      <div class="time-bonus"><img src="clock.png"></div>
+    </div>
+    <div class="hole">
+      <div class="mole"><img src="pet_head_normal.png"></div>
+      <div class="bomb"><img src="bomb.png"></div>
+      <div class="star"><img src="star.png"></div>
+      <div class="jackpot-star"><img src="jackpot-star.png"></div>
+      <div class="special-mole"><img src="special_mole.png"></div>
+      <div class="time-bonus"><img src="clock.png"></div>
+    </div>
+    <div class="hole">
+      <div class="mole"><img src="pet_head_normal.png"></div>
+      <div class="bomb"><img src="bomb.png"></div>
+      <div class="star"><img src="star.png"></div>
+      <div class="jackpot-star"><img src="jackpot-star.png"></div>
+      <div class="special-mole"><img src="special_mole.png"></div>
+      <div class="time-bonus"><img src="clock.png"></div>
+    </div>
+    <div class="hole">
+      <div class="mole"><img src="pet_head_normal.png"></div>
+      <div class="bomb"><img src="bomb.png"></div>
+      <div class="star"><img src="star.png"></div>
+      <div class="jackpot-star"><img src="jackpot-star.png"></div>
+      <div class="special-mole"><img src="special_mole.png"></div>
+      <div class="time-bonus"><img src="clock.png"></div>
+    </div>
+    <div class="hole">
+      <div class="mole"><img src="pet_head_normal.png"></div>
+      <div class="bomb"><img src="bomb.png"></div>
+      <div class="star"><img src="star.png"></div>
+      <div class="jackpot-star"><img src="jackpot-star.png"></div>
+      <div class="special-mole"><img src="special_mole.png"></div>
+      <div class="time-bonus"><img src="clock.png"></div>
+    </div>
+    <div class="hole">
+      <div class="mole"><img src="pet_head_normal.png"></div>
+      <div class="bomb"><img src="bomb.png"></div>
+      <div class="star"><img src="star.png"></div>
+      <div class="jackpot-star"><img src="jackpot-star.png"></div>
+      <div class="special-mole"><img src="special_mole.png"></div>
+      <div class="time-bonus"><img src="clock.png"></div>
+    </div>
+    <div class="hole">
+      <div class="mole"><img src="pet_head_normal.png"></div>
+      <div class="bomb"><img src="bomb.png"></div>
+      <div class="star"><img src="star.png"></div>
+      <div class="jackpot-star"><img src="jackpot-star.png"></div>
+      <div class="special-mole"><img src="special_mole.png"></div>
+      <div class="time-bonus"><img src="clock.png"></div>
+    </div>
+    <div class="hole">
+      <div class="mole"><img src="pet_head_normal.png"></div>
+      <div class="bomb"><img src="bomb.png"></div>
+      <div class="star"><img src="star.png"></div>
+      <div class="jackpot-star"><img src="jackpot-star.png"></div>
+      <div class="special-mole"><img src="special_mole.png"></div>
+      <div class="time-bonus"><img src="clock.png"></div>
+    </div>
+    <div class="hole">
+      <div class="mole"><img src="pet_head_normal.png"></div>
+      <div class="bomb"><img src="bomb.png"></div>
+      <div class="star"><img src="star.png"></div>
+      <div class="jackpot-star"><img src="jackpot-star.png"></div>
+      <div class="special-mole"><img src="special_mole.png"></div>
+      <div class="time-bonus"><img src="clock.png"></div>
+    </div>
+  </div>
+  <div id="game-message" class="hidden">
+    <h2>關卡 1</h2>
+  </div>
+
+  <img id="hammer" src="hammer.png" alt="hammer">
+
+  <audio id="bgm" src="bgm.mp3" loop></audio>
+  <audio id="bonkSound" src="bonk.wav"></audio>
+  <audio id="bombSound" src="bomb.mp3"></audio>
+  <audio id="starSound" src="star.mp3"></audio>
+  <audio id="jackpotSound" src="jackpot.mp3"></audio>
+  <audio id="specialSound" src="special_sound.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
